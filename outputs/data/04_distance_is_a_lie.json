@@ -1,0 +1,16 @@
+{
+  "pearson_true_vs_plotted_distance": 0.2224,
+  "spearman_true_vs_plotted_distance": 0.25,
+  "cv_true_distance": 0.204,
+  "cv_plotted_distance": 0.2945,
+  "planted_closest_pair": [
+    "C1",
+    "C4"
+  ],
+  "planted_farthest_pair": [
+    "C0",
+    "C3"
+  ],
+  "no_cluster_fake_silhouette_tsne": 0.392,
+  "no_cluster_fake_silhouette_pca": 0.3474
+}

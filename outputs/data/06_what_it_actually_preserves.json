@@ -1,0 +1,36 @@
+{
+  "methods": [
+    "PCA",
+    "t-SNE",
+    "UMAP"
+  ],
+  "umap_installed": true,
+  "trustworthiness_k10": {
+    "PCA": 0.8754,
+    "t-SNE": 0.9993,
+    "UMAP": 0.9982
+  },
+  "global_distance_preservation": {
+    "PCA": 0.8116,
+    "t-SNE": 0.6208,
+    "UMAP": 0.3079
+  },
+  "swiss_roll_tsne_trustworthiness_k10": 0.9993,
+  "valid_uses": [
+    "explore local neighbourhoods (who is near whom)",
+    "spot that some structure exists",
+    "generate hypotheses to test on the original features"
+  ],
+  "invalid_uses": [
+    "reading cluster size or spread off the plot",
+    "reading between-cluster distance as dissimilarity",
+    "counting blobs as the true number of clusters"
+  ],
+  "honest_presentation_rules": [
+    "always report perplexity and the random seed",
+    "show more than one embedding (vary perplexity and seed)",
+    "never quantify anything from the plot",
+    "confirm any apparent cluster on the original features, not the picture",
+    "reach for PCA (or another distance-preserving method) when you need global structure or distances"
+  ]
+}

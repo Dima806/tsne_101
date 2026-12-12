@@ -1,0 +1,23 @@
+{
+  "names": [
+    "A (huge, loose)",
+    "B (tiny, tight)",
+    "C (medium)"
+  ],
+  "true_radii": [
+    24.616,
+    1.885,
+    9.081
+  ],
+  "plotted_radii": [
+    4.081,
+    4.118,
+    4.162
+  ],
+  "cv_true": 0.7998,
+  "cv_plot": 0.008,
+  "cv_ratio_plot_over_true": 0.01,
+  "true_B_over_A": 0.0766,
+  "plotted_B_over_A": 1.009,
+  "verdict": "tiny B is ~13x smaller than A in truth, but plotted ~101% of A's size"
+}

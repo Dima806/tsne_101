@@ -1,0 +1,15 @@
+{
+  "n_points": 720,
+  "n_dims": 10,
+  "n_clusters": 6,
+  "perplexity": 30.0,
+  "digits_n_points": 1797,
+  "tsne_trustworthiness_k10": 0.9789,
+  "tsne_global_distance_preservation": 0.884,
+  "pca_global_distance_preservation": 0.9412,
+  "tempting_but_unproven_readings": [
+    "there are exactly six groups",
+    "far-apart islands are very different groups",
+    "a big blob is a large or more diverse group"
+  ]
+}

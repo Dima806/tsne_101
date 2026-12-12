@@ -1,0 +1,12 @@
+{
+  "n_points": 180,
+  "perplexity": 20.0,
+  "n_iter": 1000,
+  "scratch_runtime_seconds": 0.49,
+  "final_kl_divergence": 0.5221,
+  "scratch_silhouette": 0.9071,
+  "sklearn_silhouette": 0.8865,
+  "scratch_trustworthiness_k10": 0.9565,
+  "sklearn_trustworthiness_k10": 0.9613,
+  "fraction_of_P_below_1e-6": 0.6902
+}

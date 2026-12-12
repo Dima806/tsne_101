@@ -1,0 +1,54 @@
+# tsne_101 — the knobs. Nothing numeric should be hardcoded in modules/notebooks;
+# read it from here via src.config.load_settings().
+
+seed: 42
+n_dims: 10
+
+# From-scratch t-SNE defaults (notebook 02 + library).
+tsne:
+  perplexity: 30.0
+  n_components: 2
+  n_iter: 1000
+  learning_rate: 200.0
+  early_exaggeration: 12.0
+  exaggeration_iters: 250
+  momentum_initial: 0.5
+  momentum_final: 0.8
+  momentum_switch_iter: 250
+  init: pca
+
+# Stability sweeps (notebook 05).
+perplexity_sweep: [5.0, 15.0, 30.0, 60.0, 120.0]
+seed_sweep: [0, 1, 2, 3, 4]
+
+# Neighborhood preservation (notebook 06).
+trustworthiness_k: 10
+
+# Planted-truth scenarios. We KNOW these numbers; the whole project measures the
+# plot against them.
+scenarios:
+  # SIZE is a lie: EQUAL point counts, wildly different true spreads, placed far enough
+  # apart to stay separable. t-SNE equalises density, so the tiny-tight cluster inflates to
+  # the same plotted size as the huge-loose one.
+  size:
+    n_dims: 10
+    center_scale: 40.0
+    clusters:
+      - {label: "A (huge, loose)", n: 150, std: 8.0}
+      - {label: "B (tiny, tight)", n: 150, std: 0.6}
+      - {label: "C (medium)", n: 150, std: 3.0}
+
+  # DISTANCE is a lie: tight clusters at deliberately UNEQUAL known separations.
+  distance:
+    n_dims: 10
+    center_scale: 20.0
+    n_clusters: 6
+    std: 1.2
+    n_per_cluster: 100
+
+  # The no-cluster control: ONE smooth Gaussian blob. t-SNE still fills it with spurious
+  # clumps, filaments and gaps that look like structure.
+  no_cluster:
+    n_dims: 10
+    n: 300
+    std: 1.0
